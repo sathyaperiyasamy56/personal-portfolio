@@ -1,0 +1,943 @@
+@import url('https://fonts.googleapis.com/css2?family=Port+Lligat+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Flavors&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Acme&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+body {
+    font-family: "League Spartan", sans-serif;
+    overflow-x: hidden;
+}
+/* navbar */
+nav {
+    z-index: 999;
+}
+.background {
+    background-image: url("./assets/background.jpg");
+    min-height: 100vh;
+    padding: 50px;
+    position: relative;
+    overflow: hidden;
+}
+.gap {
+    gap: 40px;
+    margin-left: 350px;
+    font-size: 20px;
+}
+.bg-light {
+    background-color: transparent!important;
+}
+.h1 {
+    font-size: 80px;
+}
+.br {
+    padding: 0px 20px;
+    padding-top: 10px;
+    background-color: crimson;
+    text-decoration: none;
+    color: white;
+    border-radius: 40px;
+    box-shadow: -3px 6px 10px 2px crimson;
+    /* box-shadow: 0 0 20px rgba(255,255,255,0.3),
+        inset 0 0 10px rgba(255,255,255,0.8); */
+}
+.navbar-toggler {
+    background-color: white;
+}
+/* profile */
+.profile-div {
+    color: white;
+    margin-top: 100px;
+    margin-left: 100px;
+    display: flex;
+    gap: 80px;
+}
+.pic {
+    border-radius: 50%;
+}
+.info {
+    width: 50%;
+    gap: 10px;
+    flex-direction: column;
+    font-family: "Oswald", sans-serif;
+}
+.web-developer {
+    font-size: 90px;
+}
+.opacity {
+    opacity: 0.5;
+    font-family: "Port Lligat Sans", sans-serif;
+    margin-top: 30px;
+}
+.image {
+    width: 700px;
+    position: absolute;
+    transform: rotate(40deg) translate(120px);
+}
+.background2 {
+    background-color: black;
+    min-height: 100vh;
+    color: white;
+    position: relative;
+    padding: 20px;
+}
+.button {
+    width: 150px;
+    padding: 13px;
+    border-radius: 30px;
+    border: none;
+    background-color: crimson;
+    color: white;
+    font-size: 20px;
+}
+/* about */
+.about {
+    border-bottom: 2px dashed white;
+    width: 100px;
+    margin: auto;
+}
+.width {
+    width: 50%;
+    margin-left: 47%;
+    margin-top: 100px;
+}
+/* cube */
+.cube {
+    position: relative;
+    height: 200px;
+    width: 200px;
+    transform-style: preserve-3d;
+    animation: cube 5s linear infinite;
+}
+@keyframes cube {
+    from {
+        transform: rotateX(0deg) rotateY(0deg);
+    }
+    to {
+        transform: rotateX(360deg) rotateY(360deg);
+    }
+}
+/* cubes boxes */
+.box {
+    height: 200px;
+    width: 200px;
+    background-color: crimson;
+    position: absolute;
+}
+.box2 {
+    height: 50px;
+    width: 50px;
+    position: absolute;
+    margin: 10px;
+    border: 2px solid white;
+}
+
+.color2 {
+    left: 65px;
+}
+.color3 {
+    left: 125px;
+}
+.color4 {
+    top: 60px;
+}
+.color5 {
+    top: 60px;
+    left: 65px;
+}
+.color6 {
+    top: 60px;
+    left: 125px;
+}
+.color7 {
+    top: 120px;
+}
+.color8 {
+    left: 65px;
+    top: 120px;
+}
+.color9 {
+    left: 125px;
+    top: 120px;
+}
+.top {
+    transform: rotateX(90deg) translateZ(100px);
+}
+.bottom {
+    transform: rotateX(-90deg) translateZ(100px);
+}
+.right {
+    transform: rotateY(90deg) translateZ(100px);
+}
+.left {
+    transform: rotateY(-90deg) translateZ(100px);
+}
+.front {
+    transform: rotateX(0deg) translateZ(100px);
+}
+.back {
+    transform: rotateX(-180deg) translateZ(100px);
+}
+.cube {
+    left: 200px;
+    top: 250px;
+}
+.cube:hover {
+    animation-play-state: paused;
+}
+h3 {
+    font-size: 100px;
+    position: absolute;
+    top: 0px;
+    animation: web 7s infinite alternate;
+    color: crimson;
+}
+@keyframes web {
+    from {
+        transform: translate(-100%);
+    }
+    to {
+        transform: translate(100%);
+    }
+    
+}
+/* icon div */
+.icons-div {
+    position: absolute;
+    font-size: 30px;
+    position: relative;
+}
+.i1 {
+    position: absolute;
+    left: 80px;
+    top: 40px;
+}
+.i2 {
+    position: absolute;
+    left: 500px;
+    top: 240px;
+}
+.i3 {
+    position: absolute;
+    left: 300px;
+    top: 350px;
+}
+.i4 {
+    position: absolute;
+    top: 250px;
+    left: 80px;
+}
+.i5 {
+    position: absolute;
+    left: 500px;
+    top: 40px;
+}
+.i6 {
+    position: absolute;
+    left: 300px;
+    bottom: 70px;
+}
+/* skills */
+.skills {
+    width: 80px;
+}
+/* card div */
+.cards {
+    display: flex;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+/* card */
+.card {
+    height: 350px;
+    width: 300px;
+    border: 2px solid white;
+    background-color: transparent;
+    margin: auto;
+    margin-top: 30px;
+    padding: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    border-radius: 10px;
+}
+/* button */
+.btnn {
+    padding: 5px 10px;
+    background-color: crimson;
+    color: white;
+    font-size: 20px;
+    font-family: "Acme", sans-serif;
+    letter-spacing: 3px;
+    border: none;
+    border: 1px solid white;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    margin-top: 60px;
+}
+.btnn:hover {
+    box-shadow: inset 5px 5px 10px pink;
+    transform: scale(0.9);
+    transition-duration: 2s;
+}
+/* number */
+.one {
+     color: black;
+     text-shadow: -1px 0 white, 0 1px white, 1px 0 white, 0 -1px white;
+    font-size: 200px;
+    position: absolute;
+    left: -40px;
+    background-color: black;
+    height: 200px;
+    top: 30px;
+    /* padding-bottom: 20px; */
+}
+/* white circle */
+.round {
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    background-color: white;
+    position: absolute;
+    left: -20px;
+    top: 220px;
+}
+/* box */
+.dappa {
+    height: 50px;
+    width: 30px;
+    background-color: black;
+    position: absolute;
+    left: -20px;
+    top: 220px;
+    transform: rotate(40deg);
+}
+.round2 {
+    left: -35px;
+    top: 210px;
+}
+.dappa2 {
+    width: 32px;
+    left: -34px;
+    transform: unset;
+}
+.round3 {
+    left: -30px;
+}
+.four {
+    left: -70px;
+}
+.round4 {
+    left: -17px;
+}
+.round5 {
+    left: -26px;
+    top: 210px;
+}
+.pookie {
+    height: 50px;
+    width: 50px;
+    position: absolute;
+    left: -25px;
+    z-index: 1;
+    top: 13px;
+}
+/* project */
+.prjt {
+    width: 130px;
+}
+.pr1 {
+    font-family: "Righteous", sans-serif;
+    font-size: 30px;
+    position: absolute;
+    height: 200px;
+    width: 250px;
+    background-image: linear-gradient(crimson,blue);
+    margin-top: 130px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: rotate(20deg);
+    z-index: 3;
+    margin-left: 100px;
+}
+.image1 {
+    margin-top: 150px;
+    border-radius: 20px;
+    transform: rotate(20deg);
+     margin-left: 100px;
+     z-index: 2;
+}
+.pr1:hover {
+    margin-top:10px;
+    transition-duration: 2s;
+    transition-timing-function: ease ease-in-out;
+}
+.project-div {
+    display: flex;
+    gap: 100px;
+}
+.glo {
+    margin-top: 100px;
+    font-size: 50px;
+    font-family: "Exo 2", sans-serif;
+    color: crimson;
+}
+.para1 {
+    font-size: 30px;
+    font-family: "Exo 2", sans-serif;
+    width: 80%;
+}
+/* education */
+.education {
+    width: 167px;
+}
+/* circles */
+.circles {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+    position: relative;
+}
+.circle1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* mini circle */
+.kutty-circle {
+    position: absolute;
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    background-color: black;
+    left: 20%;
+}
+.kutty2 {
+    left: 53%;
+    height: 100px;
+    width: 100px;
+}
+.kutty3 {
+    left: 87%;
+    height: 70px;
+    width: 70px;
+}
+.circle1 {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    border: 30px solid crimson;
+}
+.cls {
+    opacity: 0;
+    position: absolute;
+}
+.cls:hover {
+    opacity: 1;
+    background-color: black;
+    transition-duration: 2s;
+    font-size: 42px;
+}
+.summa {
+    font-size: 150px;
+    text-align: center;
+    margin-top: 100px;
+    background-image: url("./assets/startxt.jpg");
+     background-size:cover;
+    background-position:center;
+    background-clip: text;
+    color: transparent;
+}
+/* contact */
+.contact {
+    width: 130px;
+}
+.circle-div {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+.first-circle {
+    height: 250px;
+    width: 250px;
+    box-shadow: 5px 5px 10px black;
+    border-radius: 50%;
+    position: relative;
+}
+.second-circle {
+    height: 195px;
+    width: 195px;
+    border-radius: 50%;
+    box-shadow: 3px 3px 7px black;
+    position: absolute;
+    top: 146px;
+    left: 11%;
+}
+.clr1 {
+    background-image: linear-gradient(black 30%,crimson 70%);
+}
+.colr1 {
+    background-image: linear-gradient(black,black,crimson);
+}
+.clr2 {
+    background-image: linear-gradient(black 30%,green 70%);
+}
+.colr2 {
+    background-image: linear-gradient(black,black,green);
+}
+.clr3 {
+    background-image: linear-gradient(black 30%,pink 70%);
+}
+.colr3 {
+    background-image: linear-gradient(black,black,pink);
+}
+.clr4 {
+    background-image: linear-gradient(black 30%,purple 70%);
+}
+.colr4 {
+    background-image: linear-gradient(black,black,purple);
+}
+.clr5 {
+    background-image: linear-gradient(black 30%,grey 70%);
+}
+.colr5 {
+    background-image: linear-gradient(black,black,grey);
+}
+.clr6 {
+    background-image: linear-gradient(black 30%,maroon 70%);
+}
+.colr6 {
+    background-image: linear-gradient(black,black,maroon);
+}
+.sec-cir {
+    left: 43.5%;
+}
+.thi-cir {
+    left: 76%;
+}
+.cir1 {
+    top: 61%;
+}
+/* hand */
+.hand1 {
+    position: absolute;
+    top: 35%;
+    left: 15%;
+}
+.hand2 {
+    position: absolute;
+    left: 47%;
+    top: 35%;
+}
+.hand3 {
+    position: absolute;
+    left: 80%;
+    top: 35%;
+    height: 40px;
+    width: 90px;
+}
+.hand4 {
+    position: absolute;
+    top: 76%;
+    left: 15%;
+}
+.hand5 {
+    position: absolute;
+    top: 76%;
+    left: 47%;
+}
+.hand6 {
+    position: absolute;
+    top: 76%;
+    left: 80%;
+}
+/* icon */
+.itag1 {
+    position: absolute;
+    top: 28%;
+    left: 16%;
+    font-size: 40px;
+}
+.itag2 {
+    position: absolute;
+    top: 28%;
+    left: 48%;
+    font-size: 40px;
+}
+.itag3 {
+    position: absolute;
+    top: 28%;
+    left: 81%;
+    font-size: 40px;
+}
+.itag4 {
+    position: absolute;
+    left: 16%;
+    top: 69%;
+    font-size: 40px;
+}
+.itag5 {
+    position: absolute;
+    left: 48%;
+    top: 69%;
+    font-size: 40px;
+}
+.itag6 {
+    position: absolute;
+    left: 81%;
+    top: 69%;
+    font-size: 40px;
+}
+.itag {
+    animation: jump 1s infinite;
+}
+@keyframes jump {
+    from {
+        transform: translateY(-30px);
+    }
+    to {
+        transform: translateY(0px);
+        font-size: 30px;
+    }
+}
+@media only screen and (max-width:1250px) {
+    section {
+        background-image: unset;
+        background-color: black;
+    }
+    .pic {
+        position: absolute;
+        top: 150px;
+        left: 30%;
+    }
+    .profile-div {
+        margin-top: 400px;
+    }
+    .gap {
+    gap: 10px;
+    margin-left: 20px;
+    font-size: 20px;
+}
+.h1 {
+    font-size: 50px;
+}
+.image {
+    display: none;
+}
+.profile-div {
+    flex-direction: column;
+}
+.info,.image {
+    width: 100%;
+}
+h3 {
+    display: none;
+}
+.background2 {
+    min-height: unset;
+    min-height: 750px;
+}
+.background {
+    min-height: 750px;
+}
+.cards {
+    flex-direction: column;
+}
+.card {
+    width: 60%;
+}
+.kutty3 {
+    height: 80px;
+    width: 80px;
+}
+.second-circle {
+    display: none;
+}
+.itag {
+    font-size: 50px;
+}
+.icons-div {
+    display: none;
+}
+
+}
+@media only screen and (max-width:990px) {
+    .br {
+        background-color: unset;
+        box-shadow: unset;
+        padding: 0px;
+    }
+    .navbar2 {
+        position: fixed;
+    }
+    .project-div {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .para1,.glo {
+        width: 90%;
+        margin-left: 10%;
+    }
+    .pr1,.image1 {
+        margin-left:30%;
+    }
+    .background2 {
+        min-height: unset;
+    }
+    .back-height {
+        height: 800px;
+    }
+    .width {
+        position: absolute;
+        top: 65%;
+        width: 100%;
+        margin-left: unset;
+        left: 10%;
+        width: 70%;
+    }
+    .cube {
+        left: 35%;
+    }
+    .circles {
+        flex-direction: column;
+        gap: 60px;
+    }
+    .kutty1 {
+        left: 55%;
+    }
+    .kutty2 {
+        left: 56%;
+    }
+    .kutty3 {
+        left: 56%;
+    }
+    .circle-div {
+        flex-direction: column;
+    }
+    .hand1 {
+        top: 15%;
+        margin-left: 32%;  
+    }
+    .itag1 {
+        top: 11%;
+        margin-left: 32%;
+    }
+    .hand2 {
+        top: 30%;
+    }
+    .itag2 {
+        top: 26%;
+    }
+    .hand3 {
+        margin-left: -33%;
+        top: 45%;
+    }
+    .itag3 {
+        top: 41%;
+        margin-left: -33%;
+    }
+    .hand4 {
+        top: 63%;
+        margin-left: 32%;  
+    }
+    .itag4 {
+        top: 59%;
+        margin-left: 32%;
+    }
+    .hand5 {
+        top: 79%;
+    }
+    .itag5 {
+        top: 75%;
+    }
+    .hand6 {
+        margin-left: -33%;
+        top: 93%;
+    }
+    .itag6 {
+        top: 89%;
+        margin-left: -33%;
+    }
+}
+@media only screen and (min-width:300px) and (max-width:750px) {
+    .project-div {
+        display: flex;
+        flex-direction: column;
+        height:900px
+    }
+    .para1 {
+        width: 100%;
+
+    }
+}
+@media only screen and (max-width:1100px) {
+    .hand1,.hand4 {
+        left: 14%;
+    }
+    .hand2,.hand5 {
+        left: 46%;
+    }
+    .hand3,.hand6 {
+        left: 79%;
+    }
+}
+@media only screen and (min-width:900px) and (max-width:1250px) {
+    .width{
+        width: 50%;
+        margin-left: 500px;
+    }
+    .about {
+        position: absolute;
+        top: 20px;
+        left: 45%;
+    }
+    .icons-div {
+        display: none;
+        left: 45%;
+    }
+    .width {
+        margin-top: 30px;
+        width: 45%;
+    }
+}
+@media only screen and (min-width:300px) and (max-width:900px) {
+    .about {
+        position: absolute;
+        top: 20px;
+        left: 45%;
+    }
+
+}
+@media only screen and (min-width:300px) and (max-width:800px) {
+    .info {
+        left: 30px;
+    }
+}
+@media only screen and (min-width:300px) and (max-width:1000px) {
+    .info {
+        position: absolute;
+        top: 50%;
+    }
+    .background {
+        min-height: 1000px;
+    }
+    .opacity {
+        width: 70%;
+        /* left: -300px; */
+    }
+} 
+@media only screen and (min-width:300px) and (max-width:799px) {
+    .background {
+        min-height: 1700px;
+    }
+}
+@media only screen and (min-width:900px) and (max-width:1000px) {
+    .opacity {
+        left: -300px;
+    }
+}
+@media only screen and (min-width:300px) and (max-width:800px) {
+    .background {
+        min-height: 1000px;
+    }
+    .info {
+        top: 50%;
+    }
+    .width {
+        top:54%;
+    }
+    .first {
+        top: 10%;
+    }
+    .para1 {
+        width: 80%;
+    }
+}
+@media only screen and (min-width:300px) and (max-width:600px) {
+    .info {
+        left: 20px;
+        top: 40%;
+    }
+    .pic {
+        left: 12%;
+        height: 250px;
+        width: 250px;
+    }
+    .web-developer {
+        font-size: 40px;
+    }
+    .background {
+        min-height: 1200px;
+    }
+    .cube {
+        left: 20%;
+    }
+
+    .background2 {
+        min-height: 1000px;
+    }
+    .width {
+        top: 500px;
+    }
+    
+    .pr1,.image1 {
+        height: 150px;
+        width: 150px;
+    }
+    .btnn {
+        font-size: 10px;
+        margin-top: 100px;
+    }
+    /* .image1 {
+        width: 200px;
+        height: 300px;
+    } */
+    .summa {
+        font-size: 40px;
+    }
+    .kutty1 {
+        left: 57%;
+    }
+    .kutty2 {
+        left: 58%;
+    }
+    .kutty3 {
+        left: 60%;
+    }
+    .hand1,.hand4 {
+        left: 10%;
+    }
+    .hand2,.hand5 {
+        left: 42%;
+    }
+    .hand3,.hand6 {
+        left: 75%;
+    }
+}
+@media only screen and (max-width:400px) {
+    .card {
+        width: 200px;
+    }
+    .para1 {
+        font-size: 25px;
+    }
+    .about {
+        left: 10%;
+    }
+}
